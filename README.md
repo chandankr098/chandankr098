@@ -1,10 +1,9 @@
-## Hi there 👋
+## Hi there I'm Chandan Kumar👋
 
-<!--
+<!-- I am full Stack Developer
 **chandankr098/chandankr098** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
-
 - 💫 About me
     • Enthusiastic about technology and deeply captivated by design aesthetics, I am an undergraduate embarking on a journey in field of computer science engineering.
 • Presently, I am engrossed in the study of DSA (Data Structures and Algorithms), employing the versatile language of Java.
@@ -14,5 +13,6 @@ Here are some ideas to get you started:
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- ##⚡ Technical Skilss: 
+- **Languages : ** JavaScript, Python, Java, C++
 -->
