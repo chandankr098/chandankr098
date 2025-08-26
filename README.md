@@ -15,4 +15,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ##⚡ Technical Skilss: 
 - **Languages : ** JavaScript, Python, Java, C++
+
 -->
